@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\GitStudy\\Codekata_SmallSubstr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3577B6E3-DE0E-4BFD-847A-19ECE50B9F77}|Codekata_SmallSubstr\\Codekata_SmallSubstr.vcxproj|C:\\GitStudy\\Codekata_SmallSubstr\\Codekata_SmallSubstr\\solution.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3577B6E3-DE0E-4BFD-847A-19ECE50B9F77}|Codekata_SmallSubstr\\Codekata_SmallSubstr.vcxproj|solutionrelative:Codekata_SmallSubstr\\solution.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "solution.cpp",
+              "DocumentMoniker": "C:\\GitStudy\\Codekata_SmallSubstr\\Codekata_SmallSubstr\\solution.cpp",
+              "RelativeDocumentMoniker": "Codekata_SmallSubstr\\solution.cpp",
+              "ToolTip": "C:\\GitStudy\\Codekata_SmallSubstr\\Codekata_SmallSubstr\\solution.cpp",
+              "RelativeToolTip": "Codekata_SmallSubstr\\solution.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-23T03:43:25.359Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

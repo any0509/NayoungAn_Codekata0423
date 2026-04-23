@@ -1,0 +1,3 @@
+﻿  solution.cpp
+C:\GitStudy\Codekata_SmallSubstr\Codekata_SmallSubstr\solution.cpp(9,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Codekata_SmallSubstr.vcxproj -> C:\GitStudy\Codekata_SmallSubstr\x64\Debug\Codekata_SmallSubstr.exe
